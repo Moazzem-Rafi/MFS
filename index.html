@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MFS</title>
+    <link rel="stylesheet" href="src/output.css" />
+  </head>
+  <body>
+    <section>
+      <div class="max-w-[800px] mx-auto text-center my-3">
+        <div class="toast toast-top toast-center z-10">
+          <div class="alert bg-red-600" id="errorMsg" hidden>
+            <span>Wrong info</span>
+          </div>
+          <div class="alert alert-success" id="successMsg" hidden>
+            <span>Message sent successfully.</span>
+          </div>
+        </div>
+
+        <div class="mockup-phone">
+          <div class="mockup-phone-camera"></div>
+
+          <div
+            class="mockup-phone-display text-black grid place-content-center bg-amber-100"
+          >
+            <div class="hero">
+              <div class="hero-content flex-col lg:flex-row-reverse">
+                <div
+                  class="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl"
+                >
+                  <div class="card-body">
+                    <fieldset class="fieldset w-[320px]">
+                      <label class="label text-black">Phone Number</label>
+                      <input
+                        type="text"
+                        id="mbNumber"
+                        class="input text-black"
+                        placeholder="Phone Number"
+                      />
+                      <label class="label text-black">Pin Number</label>
+                      <input
+                        type="password"
+                        id="pinNumber"
+                        class="input text-black"
+                        placeholder="4 Digit Pin"
+                      />
+                      <button
+                        class="btn btn-neutral bg-blue-800 mt-4"
+                        id="lGBtn"
+                      >
+                        Login
+                      </button>
+                    </fieldset>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="src/js/script.js"></script>
+  </body>
+</html>
